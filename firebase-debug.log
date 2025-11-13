@@ -1,0 +1,35 @@
+[debug] [2025-11-13T02:22:47.050Z] ----------------------------------------------------------------------
+[debug] [2025-11-13T02:22:47.053Z] Command:       /usr/local/bin/firebase /home/student-04-f597f01e3d66/.cache/firebase/tools/lib/node_modules/firebase-tools/lib/bin/firebase init
+[debug] [2025-11-13T02:22:47.053Z] CLI Version:   14.24.2
+[debug] [2025-11-13T02:22:47.053Z] Platform:      linux
+[debug] [2025-11-13T02:22:47.053Z] Node Version:  v20.18.2
+[debug] [2025-11-13T02:22:47.053Z] Time:          Thu Nov 13 2025 02:22:47 GMT+0000 (Coordinated Universal Time)
+[debug] [2025-11-13T02:22:47.054Z] ----------------------------------------------------------------------
+[debug] 
+[debug] [2025-11-13T02:22:47.056Z] >>> [apiv2][query] GET https://firebase-public.firebaseio.com/cli.json [none]
+[info] 
+     ######## #### ########  ######## ########     ###     ######  ########
+     ##        ##  ##     ## ##       ##     ##  ##   ##  ##       ##
+     ######    ##  ########  ######   ########  #########  ######  ######
+     ##        ##  ##    ##  ##       ##     ## ##     ##       ## ##
+     ##       #### ##     ## ######## ########  ##     ##  ######  ########
+
+You're about to initialize a Firebase project in this directory:
+
+  /home/student-04-f597f01e3d66/my_hugo_site
+
+[debug] [2025-11-13T02:22:47.269Z] <<< [apiv2][status] GET https://firebase-public.firebaseio.com/cli.json 200
+[debug] [2025-11-13T02:22:47.269Z] <<< [apiv2][body] GET https://firebase-public.firebaseio.com/cli.json {"cloudBuildErrorAfter":1594252800000,"cloudBuildWarnAfter":1590019200000,"defaultNode10After":1594252800000,"minVersion":"3.0.5","node8DeploysDisabledAfter":1613390400000,"node8RuntimeDisabledAfter":1615809600000,"node8WarnAfter":1600128000000}
+[debug] [2025-11-13T02:23:41.972Z] ExitPromptError: User force closed the prompt with SIGINT
+    at Interface.sigint (/home/student-04-f597f01e3d66/.cache/firebase/tools/lib/node_modules/@inquirer/core/dist/commonjs/lib/create-prompt.js:101:37)
+    at Interface.emit (node:events:518:28)
+    at Interface.emit (node:domain:489:12)
+    at [_ttyWrite] [as _ttyWrite] (node:internal/readline/interface:1125:18)
+    at ReadStream.onkeypress (node:internal/readline/interface:264:20)
+    at ReadStream.emit (node:events:530:35)
+    at ReadStream.emit (node:domain:489:12)
+    at emitKeys (node:internal/readline/utils:371:14)
+    at emitKeys.next (<anonymous>)
+    at ReadStream.onData (node:internal/readline/emitKeypressEvents:64:36)
+[error] 
+[error] Error: An unexpected error has occurred.
